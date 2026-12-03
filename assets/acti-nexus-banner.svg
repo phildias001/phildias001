@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">ACTi Nexus banner (concept)</title>
+  <desc id="desc">ACTi Nexus wordmark with the tagline Intelligence. Innovation. Integration. over a midnight navy node network.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1530"/>
+      <stop offset="0.6" stop-color="#08112A"/>
+      <stop offset="1" stop-color="#050A1A"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C4CBD6"/>
+      <stop offset="1" stop-color="#7C8699"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2F7BFF"/>
+      <stop offset="1" stop-color="#2F7BFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#1A2A4F" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)" opacity="0.45"/>
+
+  <!-- Node network, right side -->
+  <g stroke="#2F7BFF" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M860 70 L960 120 L1080 80 L1180 140 L1100 230 L980 210 L960 120"/>
+    <path d="M980 210 L880 250 L860 70"/>
+    <path d="M1080 80 L1100 230"/>
+    <path d="M1180 140 L1240 60"/>
+  </g>
+  <g fill="#2F7BFF">
+    <circle cx="860" cy="70" r="5"/>
+    <circle cx="1080" cy="80" r="5"/>
+    <circle cx="1180" cy="140" r="5"/>
+    <circle cx="1100" cy="230" r="5"/>
+    <circle cx="880" cy="250" r="5"/>
+    <circle cx="1240" cy="60" r="4"/>
+  </g>
+  <circle cx="960" cy="120" r="7" fill="#FFFFFF"/>
+  <circle cx="980" cy="210" r="6" fill="#C4CBD6"/>
+
+  <!-- Logo mark -->
+  <g transform="translate(96 96)">
+    <polygon points="64,0 119.4,32 119.4,96 64,128 8.6,96 8.6,32" fill="none" stroke="url(#metal)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M40 92 V36 L88 92 V36" fill="none" stroke="#2F7BFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="40" cy="92" r="7.5" fill="#2F7BFF"/>
+    <circle cx="40" cy="36" r="7.5" fill="#2F7BFF"/>
+    <circle cx="88" cy="92" r="7.5" fill="#2F7BFF"/>
+    <circle cx="88" cy="36" r="7.5" fill="#2F7BFF"/>
+    <circle cx="64" cy="64" r="8.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="268" y="168" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" font-weight="600" fill="#FFFFFF" letter-spacing="1">ACTi <tspan fill="#2F7BFF">Nexus</tspan></text>
+  <rect x="270" y="190" width="420" height="3" fill="url(#rule)"/>
+  <text x="270" y="228" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" fill="#AEB7C6" letter-spacing="2">Intelligence. Innovation. Integration.</text>
+</svg>
