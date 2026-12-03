@@ -5,7 +5,7 @@
 <h3 align="center">Intelligence. Innovation. Integration.</h3>
 
 <p align="center">
-  A proposed development hub for <strong>ACTi — Actualized Intelligence</strong>.
+  A proposed development hub for <a href="https://www.acti.ai"><strong>ACTi, Actualized Intelligence</strong></a>.
 </p>
 
 ---
