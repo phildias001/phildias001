@@ -44,6 +44,6 @@ ACTi Nexus is in its **founding phase**. Most project repositories are private w
 ---
 
 <p align="center">
-  <img src="./assets/acti-nexus-logo.svg" alt="ACTi Nexus mark" width="56"><br>
+  <a href="https://www.acti.ai"><img src="./assets/acti-logo.png" alt="ACTi, Actualized Intelligence" width="120"></a><br>
   <sub>ACTi Nexus · Intelligence. Innovation. Integration.</sub>
 </p>
